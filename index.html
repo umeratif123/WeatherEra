@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skywatcher</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <h1>☁️ Skywatcher</h1>
+  <p class="subtitle">Real-time weather — no API key needed</p>
+
+  <div class="search-wrap">
+    <input type="text" id="cityInput" placeholder="Enter city name..." />
+    <button onclick="searchWeather()">Search</button>
+  </div>
+
+  <p class="error" id="errorMsg"></p>
+  <div class="loader" id="loader"><div class="spinner"></div>Fetching weather...</div>
+
+  <div class="main-card" id="weatherCard">
+    <div class="city-name" id="cityName"></div>
+    <div class="country" id="countryName"></div>
+
+    <div class="temp-row">
+      <div class="temp-big" id="tempVal"></div>
+      <div class="feels" id="feelsLike"></div>
+    </div>
+
+    <div class="condition">
+      <span class="condition-icon" id="condIcon"></span>
+      <span id="condText"></span>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-icon">💧</div>
+        <div class="stat-label">Humidity</div>
+        <div class="stat-value" id="humidity"></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon">💨</div>
+        <div class="stat-label">Wind</div>
+        <div class="stat-value" id="wind"></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon">🌧️</div>
+        <div class="stat-label">Rain chance</div>
+        <div class="stat-value" id="rain"></div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon">☀️</div>
+        <div class="stat-label">UV Index</div>
+        <div class="stat-value" id="uv"></div>
+        <div class="uv-bar"><div class="uv-fill" id="uvFill"></div></div>
+      </div>
+    </div>
+
+    <div class="section-title">7-Day Forecast</div>
+    <div class="forecast-row" id="forecastRow"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
